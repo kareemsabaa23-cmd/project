@@ -1,0 +1,14 @@
+C:\Users\Check-IN\source\repos\prob\prob\bin\Debug\net8.0\prob.exe
+C:\Users\Check-IN\source\repos\prob\prob\bin\Debug\net8.0\prob.deps.json
+C:\Users\Check-IN\source\repos\prob\prob\bin\Debug\net8.0\prob.runtimeconfig.json
+C:\Users\Check-IN\source\repos\prob\prob\bin\Debug\net8.0\prob.dll
+C:\Users\Check-IN\source\repos\prob\prob\bin\Debug\net8.0\prob.pdb
+C:\Users\Check-IN\source\repos\prob\prob\obj\Debug\net8.0\prob.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Check-IN\source\repos\prob\prob\obj\Debug\net8.0\prob.AssemblyInfoInputs.cache
+C:\Users\Check-IN\source\repos\prob\prob\obj\Debug\net8.0\prob.AssemblyInfo.cs
+C:\Users\Check-IN\source\repos\prob\prob\obj\Debug\net8.0\prob.csproj.CoreCompileInputs.cache
+C:\Users\Check-IN\source\repos\prob\prob\obj\Debug\net8.0\prob.dll
+C:\Users\Check-IN\source\repos\prob\prob\obj\Debug\net8.0\refint\prob.dll
+C:\Users\Check-IN\source\repos\prob\prob\obj\Debug\net8.0\prob.pdb
+C:\Users\Check-IN\source\repos\prob\prob\obj\Debug\net8.0\prob.genruntimeconfig.cache
+C:\Users\Check-IN\source\repos\prob\prob\obj\Debug\net8.0\ref\prob.dll
